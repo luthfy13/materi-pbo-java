@@ -14,7 +14,7 @@
 ---
 
 **Dosen Pengampu:**  
-Lutfi Budi, S.Kom., M.T.
+Lutfi Budi Ilmawan, S.Kom., M.Cs.
 
 ---
 
